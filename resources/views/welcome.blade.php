@@ -13,9 +13,9 @@
         <!-- Styles / Scripts -->
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     </head>
-    <body class="light:bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#ffffff] flex pb-0 lg:pb-0 p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
-        <header class="w-full lg:max-w-8xl max-w-[1440px] text-sm mb-6 not-has-[nav]:hidden flex items-center justify-between">
-            <h1 class="text-3xl">Service<span class="text-emerald-700">CompPC</span></h1>
+    <body class="bg-[#edecf3] text-[#ffffff] flex pb-0 lg:pb-0 p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
+        <header class="w-full lg:max-w-8xl max-w-[1440px] bg-[#000000] p-[1rem] rounded-2xl text-sm mb-6 not-has-[nav]:hidden flex items-center justify-between">
+            <h1 class="text-3xl">Pívot<span class="text-[#7194b3]">Gestión</span></h1>
             @if (Route::has('login'))
                 <nav class="flex items-center justify-end gap-4">
                     @auth
@@ -82,12 +82,51 @@
                 <section class="w-full relative flex justify-center items-center top-0 h-[30rem] bg-neutral-900/50 rounded-[2rem]">
                     <img src="{{ asset('image/fondo.webp') }}" alt="" class="w-full object-cover absolute z-[-1] top-0 h-[30rem] rounded-[2rem]">
                     <section class="w-full p-3 px-[4rem] flex gap-6 flex-col text-white">
-                        <h2 class="text-left w-[60%] text-6xl">Reparación y Mantenimiento <span class="text-emerald-700"> de Computadoras</span></h2>
-                        <p class="text-left text-2xl w-[50%]">Soluciones confiables para problemas técnicos, fallas, optimización y limpieza de tu PC. Atención personalizada y soporte experto para prolongar la vida útil de tu equipo.</p>
+                        <h2 class="text-left w-[60%] text-6xl">Transforma  <span class="text-[#324A5F]"> tu Negocio</span></h2>
+                        <p class="text-left text-2xl w-[50%]">Ayudamos a empresas a superar desafíos y a capitalizar oportunidades. A través de nuestra experiencia en consultoria, te guiamos hacia un crecimiento sostenible y una ventaja competitiva.</p>
                     </section>
                 </section>
-                <section class="w-full lg:max-w-6xl max-w-[1440px] text-sm py-[2rem]">
-                    <h2 class="text-3xl text-emerald-700 font-bold">Productos disponibles</h2>
+                <section class=" py-4 sm:py-24">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-12 sm:mb-16">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+                                Nuestra Historia
+                            </h2>
+                            <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                                En Pivot Gestión, nos apasiona el crecimiento. Conoce los principios que nos guían en cada proyecto y que nos definen como el socio estratégico ideal para tu negocio.
+                            </p>
+                            <img src="{{ asset('image/historia.webp') }}" alt="" class="w-full object-cover mt-[1rem] top-0 h-[30rem] rounded-[2rem]">
+                        </div>
+                    </div>
+                </section>
+                <section class="bg-white lg:max-w-6xl max-w-[1440px] py-16 sm:py-24">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                        <div class="md:order-1">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-4">
+                            Sobre Pivot Gestión
+                            </h2>
+                            <p class="text-lg text-gray-600 mb-6">
+                            En <strong>Pivot Gestión</strong>, nuestra misión es ser el socio estratégico que tu empresa necesita para alcanzar sus metas más ambiciosas. Nos dedicamos a transformar desafíos en oportunidades, ofreciendo consultoría empresarial con un enfoque único: la flexibilidad y la adaptación.
+                            </p>
+                            <p class="text-lg text-gray-600 mb-6">
+                            Nuestra experiencia nos permite entender que cada negocio es diferente. Por eso, no ofrecemos soluciones predefinidas; en su lugar, nos sumergimos en tus operaciones para diseñar estrategias personalizadas que impulsen un crecimiento sostenible y rentable. Nos apasiona ver a nuestros clientes prosperar, sabiendo que nuestro trabajo ayuda a construir empresas más sólidas, eficientes y preparadas para el futuro.
+                            </p>
+                            <a href="#contacto" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 transition-colors duration-300">
+                            Contáctanos
+                            </a>
+                        </div>
+
+                        <div class="md:order-2">
+                        <img src="{{ asset('image/manos.webp') }}" alt="" class="w-full object-cover mt-[1rem] top-0 h-[30rem] rounded-[2rem]">
+                        </div>
+
+                        </div>
+                    </div>
+                    </section>
+                <!-- <section class="w-full lg:max-w-6xl max-w-[1440px] text-sm py-[2rem]">
+                    <h2 class="text-3xl text-[#324A5F] font-bold">Productos disponibles</h2>
                     <p class="text-xl pt-[1rem]">Productos reparados que son vendidos a un costo comodo.</p>
                     <article class="py-[2rem] flex items-center gap-2 justify-between">
                         @for ($i = 0; $i < 4; $i++)
@@ -98,7 +137,7 @@
                                 <h3 class="text-lg font-semibold text-gray-800">Procesador Intel Core i7</h3>
                                 <p class="mt-2 text-sm text-gray-600">Octa-core, 3.8GHz, compatible con socket LGA1200</p>
                                 <div class="mt-4 flex items-center justify-between">
-                                <span class="text-xl font-bold text-emerald-700">S/250.00</span>
+                                <span class="text-xl font-bold text-[#324A5F]">S/250.00</span>
                                 <button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-emerald-700 transition-colors duration-300">
                                     Comprar
                                 </button>
@@ -107,9 +146,9 @@
                         </div>
                         @endfor
                     </article>
-                </section>
+                </section> -->
                 <section class="w-full lg:max-w-6xl max-w-[1440px] text-sm py-[2rem]">
-                    <h2 class="text-3xl text-emerald-700 font-bold">Servicios disponibles</h2>
+                    <h2 class="text-3xl text-[#324A5F] font-bold">Sobre nosotros</h2>
                     <article class="flex gap-3 py-[2rem]">
                         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-6xl mx-auto">
                             <!-- Cuadro 1 -->
@@ -117,8 +156,8 @@
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mb-4 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L15 12m0 0L9.75 7m5.25 5h-9" />
                             </svg>
-                            <h2 class="text-xl font-semibold mb-2">Reparación de Hardware</h2>
-                            <p class="text-gray-600">Diagnóstico y reparación de componentes físicos como disco duro, RAM y motherboard.</p>
+                            <h2 class="text-xl font-semibold mb-2">Misión</h2>
+                            <p class="text-gray-600">Impulsar el crecimiento sostenible de las empresas con estrategias de consultoría flexibles y orientadas a resultados.</p>
                             </div>
 
                             <!-- Cuadro 2 -->
@@ -127,8 +166,8 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.1 0-2 .9-2 2v4h4v-4c0-1.1-.9-2-2-2z" />
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6" />
                             </svg>
-                            <h2 class="text-xl font-semibold mb-2">Mantenimiento Preventivo</h2>
-                            <p class="text-gray-600">Limpieza interna y actualización de software para optimizar el rendimiento.</p>
+                            <h2 class="text-xl font-semibold mb-2">Visión</h2>
+                            <p class="text-gray-600">Ser el socio estratégico líder, reconocido por nuestra capacidad para transformar desafíos en oportunidades de éxito para nuestros clientes.</p>
                             </div>
 
                             <!-- Cuadro 3 -->
@@ -136,8 +175,8 @@
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mb-4 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L15 12m0 0L9.75 7m5.25 5h-9" />
                             </svg>
-                            <h2 class="text-xl font-semibold mb-2">Recuperación de Datos</h2>
-                            <p class="text-gray-600">Restauración de archivos perdidos o dañados en discos duros y memorias USB.</p>
+                            <h2 class="text-xl font-semibold mb-2">Valores</h2>
+                            <p class="text-gray-600">Ofrecemos Adaptabilidad, Excelencia, Integridad y Colaboración</p>
                             </div>
 
                             <!-- Cuadro 4 -->
@@ -145,16 +184,16 @@
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mb-4 text-yellow-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
                             </svg>
-                            <h2 class="text-xl font-semibold mb-2">Instalación de Software</h2>
-                            <p class="text-gray-600">Configuración y actualización de sistemas operativos y programas esenciales.</p>
+                            <h2 class="text-xl font-semibold mb-2">Otros</h2>
+                            <p class="text-gray-600">Nuestra experiencia nos permite entender que cada negocio es diferente.</p>
                             </div>
                         </div>
                         <img src="{{ asset('image/fondoservice.webp') }}" alt="" class="w-[30rem]">
                     </article>
                 </section>
                 <section class="w-full lg:max-w-6xl max-w-[1440px] text-sm py-[2rem]">
-                    <h2 class="text-3xl text-emerald-700 font-bold">Ubicanos</h2>
-                    <p class="text-xl pt-[1rem]">Nos encontramos en el corazón de la ciudad, facilitando el acceso rápido y cómodo para todos nuestros clientes. Visítanos en nuestra oficina para recibir atención personalizada y soporte técnico de alta calidad. Estamos ubicados cerca de puntos de referencia importantes y con fácil acceso en transporte público y en coche.</p>
+                    <h2 class="text-3xl text-[#324A5F] font-bold">Ubicanos</h2>
+                    <p class="text-xl text-[#000000] pt-[1rem]">Nos encontramos en el corazón de la ciudad, facilitando el acceso rápido y cómodo para todos nuestros clientes. Visítanos en nuestra oficina para recibir atención personalizada y soporte técnico de alta calidad. Estamos ubicados cerca de puntos de referencia importantes y con fácil acceso en transporte público y en coche.</p>
                     <article class="py-[2rem]">
                     <iframe
                         class="w-full h-[20rem]"
@@ -172,11 +211,11 @@
         @if (Route::has('login'))
             <div class="h-14.5 hidden lg:block"></div>
         @endif
-        <footer class="bg-emerald-700 text-gray-300 py-8 w-full">
+        <footer class="bg-[#0C1821] text-gray-300 py-8 w-full">
             <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Logo y descripción -->
                 <div>
-                <h3 class="text-2xl font-bold text-white mb-3">PC Services</h3>
+                <h3 class="text-2xl font-bold text-white mb-3">Pívot Gestión</h3>
                 <p class="text-gray-400">
                     Soluciones rápidas y confiables para tu computadora. Reparación, mantenimiento, recuperación de datos y más.
                 </p>
@@ -213,7 +252,7 @@
                 </div>
             </div>
             <div class="text-center text-white mt-8 text-sm">
-                &copy; 2025 PC Services. Todos los derechos reservados.
+                &copy; 2025 Pívot Gestión. Todos los derechos reservados.
             </div>
         </footer>
 

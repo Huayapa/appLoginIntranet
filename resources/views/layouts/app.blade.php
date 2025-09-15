@@ -20,10 +20,10 @@
 </head>
 <body>
     <div id="app">
-        <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm py-[1rem]">
+        <nav class="navbar navbar-expand-md navbar-light  bg-[#0C1821] text-[#ffffff] shadow-sm py-[1rem]">
             <div class="container">
                 <a class="navbar-brand" href="{{ url('/') }}">
-                    <h1 class="text-3xl">Service<span class="text-emerald-700">CompPC</span></h1>
+                    <h1 class="text-3xl text-[#ffffff]">Pívot<span class="text-[#324A5F]">Gestión</span></h1>
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="{{ __('Toggle navigation') }}">
                     <span class="navbar-toggler-icon"></span>
@@ -42,14 +42,14 @@
                        
                         @guest
                             @if (Route::has('login'))
-                                <li class="nav-item block">
-                                    <a class="nav-link" href="{{ route('login') }}">{{ __('Login') }}</a>
+                                <li class="nav-item block text-[#ffffff]">
+                                    <a class="nav-link text-[#ffffff]" href="{{ route('login') }}">{{ __('Login') }}</a>
                                 </li>
                             @endif
 
                             @if (Route::has('register'))
                                 <li class="nav-item">
-                                    <a class="nav-link" href="{{ route('register') }}">{{ __('Register') }}</a>
+                                    <a class="nav-link text-[#ffffff]" href="{{ route('register') }}">{{ __('Register') }}</a>
                                 </li>
                             @endif
                         @else
@@ -59,7 +59,7 @@
                                 </a>
 
                                 <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                                    <a class="dropdown-item" href="{{ route('logout') }}"
+                                    <a class="dropdown-item text-[#ffffff]" href="{{ route('logout') }}"
                                        onclick="event.preventDefault();
                                                      document.getElementById('logout-form').submit();">
                                         {{ __('Logout') }}
@@ -79,11 +79,11 @@
         <main class="py-4 flex items-center justify-center min-h-[80dvh]">
             @yield('content')
         </main>
-        <footer class="bg-emerald-700 text-gray-300 py-8 w-full">
+        <footer class="bg-[#0C1821] text-gray-300 py-8 w-full">
             <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Logo y descripción -->
                 <div>
-                <h3 class="text-2xl font-bold text-white mb-3">PC Services</h3>
+                <h3 class="text-2xl font-bold text-white mb-3">Pívot gestión</h3>
                 <p class="text-gray-400">
                     Soluciones rápidas y confiables para tu computadora. Reparación, mantenimiento, recuperación de datos y más.
                 </p>
@@ -120,7 +120,7 @@
                 </div>
             </div>
             <div class="text-center text-white mt-8 text-sm">
-                &copy; 2025 PC Services. Todos los derechos reservados.
+                &copy; 2025 Pívot Gestión. Todos los derechos reservados.
             </div>
         </footer>
     </div>
